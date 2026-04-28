@@ -1,4 +1,4 @@
-👨‍💻 Sekhar M: Senior AI Engineer | Multi-Agent Systems | RAG | LLM Architect
+## 👨‍💻 Sekhar M: Senior AI Engineer | Multi-Agent Systems | RAG | LLM Architect
 
 🔗 LinkedIn – https://www.linkedin.com/in/medikondanagasekhar
 
